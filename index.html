@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Geetmala - Study World Digital Card</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+            background-color: #111;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .card {
+            width: 100%;
+            max-width: 430px; /* Mobile screen ke hisaab se perfect size */
+            min-height: 100vh;
+            background-image: url('bg.png');
+            background-size: cover;
+            background-position: top center;
+            background-repeat: no-repeat;
+            text-align: center;
+            /* Upar se padding di hai taaki content black Study World logo ke neeche aaye */
+            padding: 190px 25px 40px 25px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: flex-start;
+        }
+        .profile-img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #000000;
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.35);
+            margin-bottom: 12px;
+            background-color: #fff;
+        }
+        h2 {
+            margin: 0;
+            color: #000000;
+            font-size: 26px;
+            font-weight: 800;
+        }
+        .subtitle {
+            color: #2b2112;
+            font-size: 15px;
+            font-weight: 600;
+            margin: 4px 0 18px;
+        }
+        .info-box {
+            background: rgba(255, 255, 255, 0.45);
+            backdrop-filter: blur(4px);
+            border: 1px solid rgba(0, 0, 0, 0.15);
+            padding: 12px 15px;
+            border-radius: 12px;
+            margin-bottom: 22px;
+            width: 100%;
+            font-size: 14px;
+            color: #111;
+            line-height: 1.6;
+        }
+        .btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+            padding: 14px;
+            margin: 8px 0;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 16px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+            transition: transform 0.1s ease;
+        }
+        .btn:active {
+            transform: scale(0.97);
+        }
+        .btn-call {
+            background-color: #000000;
+            color: #f3d299;
+            border: 1px solid #d4af37;
+        }
+        .btn-whatsapp {
+            background-color: #25D366;
+            color: #ffffff;
+        }
+        .btn-email {
+            background-color: #d93025;
+            color: #ffffff;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <!-- Profile Photo -->
+        <img src="1.jpg" alt="Geetmala" class="profile-img">
+        
+        <!-- Naam aur Kaam -->
+        <h2>Kunaal Sharma</h2>
+        <p class="subtitle">Manager</p>
+
+        <!-- Extra Details -->
+        <div class="info-box">
+            <strong>Company:</strong> Study World Classes and Library<br>
+            <strong>City:</strong> Mission Compound, Jhansi, Uttar Pradesh
+        </div>
+
+        <!-- Call Button -->
+        <a href="tel:+919569276941" class="btn btn-call">
+            📞 Call Now
+        </a>
+
+        <!-- WhatsApp Button -->
+        <a href="https://wa.me/919569276941?text=Hello%2C%20I%20scanned%20your%20QR%20code." target="_blank" class="btn btn-whatsapp">
+            💬 Message on WhatsApp
+        </a>
+
+        <!-- Email Button -->
+        <a href="mailto:kunaalsilotia2@gmail.com" class="btn btn-email">
+            ✉️ Send Email
+        </a>
+    </div>
+
+</body>
+</html>
